@@ -1,5 +1,7 @@
 # firefly-borderless-wallpaper
 
+# 蔚来萤火虫车机无边界壁纸制作 Skill（firefly-borderless-wallpaper）
+
 给 **蔚来萤火虫（firefly）** 车机做「无边界破框壁纸」的通用 Agent Skill。
 
 遵循开放的 `SKILL.md` 规范，可以直接装到 **Antigravity、Claude Code、Codex、DeepSeek Harness、WorkBuddy、豆包工作版** 等支持 Skill 的工具里用。
