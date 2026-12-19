@@ -1,0 +1,50 @@
+{
+  "style": "anime",
+  "assets": {
+    "subjectCutout": "assets/subject_cutout.png",
+    "background": "assets/background.jpg",
+    "outputDir": "output",
+    "outputName": "firefly_wallpaper_1600x1600.png"
+  },
+  "ringCrop": {
+    "preset": "moderate_crop",
+    "circleCenterX": 810,
+    "circleCenterY": 795,
+    "circleRadius": 685,
+    "bgZoom": 1.16,
+    "bgOffsetX": -22,
+    "bgOffsetY": 15
+  },
+  "subject": {
+    "size": 1210,
+    "centerX": 762,
+    "topY": 415,
+    "popoutDirections": ["left", "bottom"],
+    "edgeTermination": "full_subject",
+    "pruneFloatingSpecks": true
+  },
+  "ringStyle": {
+    "enabled": true,
+    "colorRGB": [0.98, 0.85, 0.56],
+    "lineWidth": 6.2,
+    "outerGlowAlpha": 0.36
+  },
+  "lighting": {
+    "bgDofRadius": 2.2,
+    "lightWrapStrength": 1.0,
+    "envWarmth": 0.85,
+    "lightDirectionDeg": 36,
+    "subjectKeyLight": {
+      "enabled": true,
+      "mode": "anime_cool_fair",
+      "centerOffsetYRatio": 0.43,
+      "radius": 300,
+      "strength": 1.0
+    },
+    "unifiedSunbeamAlpha": 0.14
+  },
+  "atmosphere": {
+    "particleType": "rose_petals",
+    "count": 8
+  }
+}
